@@ -1,4 +1,4 @@
-name: Update language card
+name: Update profile card
 
 on:
   schedule:
@@ -20,4 +20,4 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           COMMIT: "1"
-        run: python scripts/languages.py
+        run: python scripts/card.py
