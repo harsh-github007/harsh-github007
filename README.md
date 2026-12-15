@@ -2,7 +2,7 @@
 
 **Financial engineering · Market risk · Quantitative research**
 
-I build models that let you change an assumption and see what happens to the result. My background is in regulatory market risk reporting, including FRTB and value at risk. I also built a data pipeline that saved more than 150 hours of work each month.
+I study financial engineering and build models for equity strategies, credit risk and lending. I previously worked in regulatory market risk reporting (FRTB and VaR) and ETL automation. One automated process saved more than 150 hours a month.
 
 [LinkedIn](https://www.linkedin.com/in/harshraj-fre/) · [Website](https://www.harsh-raj.com/) · [Email](mailto:applications.harsh@gmail.com)
 
@@ -10,7 +10,7 @@ I build models that let you change an assumption and see what happens to the res
 
 ### [NSE Momentum](https://github.com/harsh-github007/Indian_Stocks_Analysis)
 
-**How much of a strategy’s return depends on a few good months?** Compare three portfolios with the Nifty 50 over 129 months. Set the best monthly returns to zero, inspect the drawdowns, or test how the choice of lag changes the evidence for alpha.
+**How much of a strategy’s return depends on a few good months?** In a 129-month backtest, setting the ten best months to zero reduced the momentum portfolio’s annualized return from 19.19% to 5.55%. This hindsight test shows how concentrated the gains were.
 
 ### [Glass Box Yield](https://github.com/harsh-github007/Glass-Box-Yield)
 
@@ -18,7 +18,7 @@ I build models that let you change an assumption and see what happens to the res
 
 ### [Mortgage Loans in India](https://github.com/harsh-github007/Mortgage-Loans-in-India)
 
-**What does a rate change mean for a household and its lender?** Compare monthly payments and prepayments, examine seven banks’ financial ratios, and apply the same impairment and recovery assumptions to four mortgage portfolios. [Run a stress test](https://harsh-github007.github.io/Mortgage-Loans-in-India/#stress)
+**How do rate changes affect borrowers, and how much could lenders lose under stress?** Compare monthly payments and prepayments, examine seven banks’ financial ratios, and apply the same impairment and recovery assumptions to four mortgage portfolios. [Run a stress test](https://harsh-github007.github.io/Mortgage-Loans-in-India/#stress)
 
 ## Publications
 
