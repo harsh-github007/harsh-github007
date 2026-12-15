@@ -18,7 +18,7 @@ I build models that let you change an assumption and see what happens to the res
 
 ### [Mortgage Loans in India](https://github.com/harsh-github007/Mortgage-Loans-in-India)
 
-**What does a rate change mean for a household and its lender?** Compare monthly payments and prepayments, examine seven banks’ financial ratios, and apply the same default and recovery assumptions to four mortgage portfolios. [Run a stress test](https://harsh-github007.github.io/Mortgage-Loans-in-India/#stress)
+**What does a rate change mean for a household and its lender?** Compare monthly payments and prepayments, examine seven banks’ financial ratios, and apply the same impairment and recovery assumptions to four mortgage portfolios. [Run a stress test](https://harsh-github007.github.io/Mortgage-Loans-in-India/#stress)
 
 ## Publications
 
