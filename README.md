@@ -6,7 +6,7 @@ I study financial engineering and build models for equity strategies, credit ris
 
 [LinkedIn](https://www.linkedin.com/in/harshraj-fre/) · [Website](https://www.harsh-raj.com/) · [Email](mailto:applications.harsh@gmail.com)
 
-## Selected projects
+## Projects
 
 ### [NSE Momentum](https://github.com/harsh-github007/Indian_Stocks_Analysis)
 
