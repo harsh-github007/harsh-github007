@@ -10,7 +10,7 @@ I study financial engineering and build models for equity strategies, credit ris
 
 ### [NSE Momentum](https://github.com/harsh-github007/Indian_Stocks_Analysis)
 
-**How much of a strategy’s return depends on a few good months?** In a 129-month backtest, setting the ten best months to zero reduced the momentum portfolio’s annualized return from 26.31% to 11.48%. This hindsight test shows how concentrated the gains were.
+**How much of a strategy’s return depends on a few good months?** In a 129-month backtest, setting the ten best months to zero reduced the momentum portfolio’s annualized return from 26.39% to 11.87%. This hindsight test shows how concentrated the gains were.
 
 ### [Glass Box Yield](https://github.com/harsh-github007/Glass-Box-Yield)
 
